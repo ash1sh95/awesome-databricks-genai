@@ -17,6 +17,8 @@
 - [Certifications](#certifications)
 - [Community & Events](#community--events)
 - [Books & Courses](#books--courses)
+- [Videos & Demos](#videos--demos)
+- [Architecture & Patterns](#architecture--patterns)
 - [Contribute](#contribute)
 
 ---
@@ -30,6 +32,11 @@
 - [Lakehouse AI](https://www.databricks.com/product/lakehouse-ai)
 - [Databricks + Hugging Face](https://www.databricks.com/blog/announcing-databricks-marketplace-hugging-face)
 - [Genie: AI Data Assistant](https://www.databricks.com/product/genie)
+- [Databricks Generative AI Cookbook](https://ai-cookbook.io/index.html)
+- [Databricks Architectures](https://www.databricks.com/resources/architectures)
+- [Databricks Industry Solutions](https://github.com/databricks-industry-solutions)
+
+---
 
 ## Tutorials & Guides
 - [Build RAG with Databricks](https://www.databricks.com/blog/building-rag-applications-databricks)
@@ -39,6 +46,12 @@
 - [Databricks + LangChain](https://python.langchain.com/docs/integrations/llms/databricks/)
 - [Databricks + LlamaIndex](https://docs.llamaindex.ai/en/stable/examples/vector_stores/DatabricksVectorSearchIndexDemo/)
 - [Retrieval Augmented Generation Best Practices](https://www.databricks.com/blog/2023/12/12/retrieval-augmented-generation-rag-databricks.html)
+- [Deploy Your LLM Chatbot with RAG, DBRX, and Vector Search](https://www.databricks.com/resources/demos/tutorials/data-science-and-ai/lakehouse-ai-deploy-your-llm-chatbot)
+- [Creating Brand-Aligned Images Using Generative AI](https://www.databricks.com/blog/creating-brand-aligned-images-using-generative-ai)
+- [Fine-Tuning Large Language Models with Hugging Face and DeepSpeed](https://www.databricks.com/blog/fine-tuning-large-language-models-hugging-face-and-deepspeed)
+- [Automating Radiology Workflow with LLMs on Databricks](https://www.databricks.com/blog/automating-radiology-workflow-large-language-models-databricks)
+
+---
 
 ## Tools & Libraries
 - [Mosaic AI Model Serving](https://docs.databricks.com/en/machine-learning/model-serving/index.html)
@@ -47,6 +60,11 @@
 - [Delta Live Tables for Streaming RAG](https://docs.databricks.com/en/delta-live-tables/index.html)
 - [Databricks Workflows](https://docs.databricks.com/en/workflows/index.html)
 - [Databricks Repos + Git](https://docs.databricks.com/en/repos/index.html)
+- [Mosaic AI Agent Framework](https://docs.databricks.com/en/large-language-models/agent-framework.html)
+- [Agent Bricks](https://docs.databricks.com/en/large-language-models/agent-bricks.html)
+- [ChunkViz](https://github.com/gkamradt/ChunkViz) – Visualize text chunks for RAG
+
+---
 
 ## Awesome Repos
 - [drcaiomoreno/Generative-AI-Using-Databricks](https://github.com/drcaiomoreno/Generative-AI-Using-Databricks)
@@ -55,22 +73,50 @@
 - [TobikoData/sqlmesh](https://github.com/TobikoData/sqlmesh)
 - [databrickslabs/pyspark-ai](https://github.com/databrickslabs/pyspark-ai)
 - [databricks-industry-solutions](https://github.com/databricks-industry-solutions)
+- [databricks/agent-bricks](https://github.com/databricks/agent-bricks)
+- [databricks/llmops](https://github.com/databricks/llmops)
+- [databricks/mosaic-ai](https://github.com/databricks/mosaic-ai)
+
+---
 
 ## Certifications
 - [Databricks Certified Data Engineer Professional](https://www.databricks.com/learn/certification/data-engineer-professional)
 - [Generative AI Engineering Certification](https://www.databricks.com/learn/certification/generative-ai-engineering)
 - [Lakehouse Fundamentals](https://www.databricks.com/learn/training/lakehouse-fundamentals)
+- [Generative AI Fundamentals](https://www.databricks.com/learn/training/generative-ai-fundamentals)
+
+---
 
 ## Community & Events
 - [Databricks Community](https://community.databricks.com/)
 - [Data + AI Summit (DAIS) 2025](https://www.databricks.com/dataaisummit)
 - [Databricks on Discord](https://discord.gg/databricks)
 - [Reddit r/databricks](https://www.reddit.com/r/databricks/)
+- [Databricks Generative AI Community Discussions](https://community.databricks.com/s/topic/0TO3n000000Hm9sGAC/generative-ai)
+
+---
 
 ## Books & Courses
 - [Databricks Lakehouse Fundamentals](https://www.databricks.com/learn/training)
 - [MLOps on Databricks](https://www.databricks.com/learn/training/mlops)
 - [Generative AI Engineering Course](https://customer-academy.databricks.com/learn/course/external/view/elearning/1460/generative-ai-engineering)
+- [Generative AI Solution Development (ROI Training)](https://roitraining.com/course/generative-ai-solution-development)
+- [Generative AI Application Development (Databricks)](https://www.databricks.com/learn/training/generative-ai-application-development)
+
+---
+
+## Videos & Demos
+- [Setting up Databricks GitHub Repos](https://www.youtube.com/watch?v=example) – Step-by-step guide for Git integration and workflow
+- [Databricks Generative AI Demos](https://www.databricks.com/resources/demos) – Official demo library for RAG, agents, and more
+- [Databricks + LangChain/LlamaIndex Demos](https://www.databricks.com/resources/demos/tutorials/data-science-and-ai/lakehouse-ai-deploy-your-llm-chatbot)
+
+---
+
+## Architecture & Patterns
+- [Generative AI Architecture Patterns](https://www.databricks.com/product/machine-learning/build-generative-ai)
+- [Multi-stage Reasoning LLM Chains](https://www.databricks.com/learn/training/generative-ai-application-development)
+- [Enterprise-Grade AI Agents](https://learn.microsoft.com/en-us/azure/databricks/large-language-models/agent-framework)
+- [Evaluation & Governance of GenAI Systems](https://roitraining.com/course/generative-ai-solution-development)
 
 ---
 
@@ -81,3 +127,6 @@ Pull requests with new resources are merged fast.
 **Found this useful? Give it a star** ⭐ — helps others discover it!
 
 ---
+
+Made with ❤️ by [Ashish Arun](https://github.com/ash1sh95)  
+Hackathon-ready | Data Engineer | GenAI + Databricks
