@@ -128,5 +128,3 @@ Pull requests with new resources are merged fast.
 
 ---
 
-Made with ❤️ by [Ashish Arun](https://github.com/ash1sh95)  
-Hackathon-ready | Data Engineer | GenAI + Databricks
