@@ -63,6 +63,7 @@
 - [Mosaic AI Agent Framework](https://docs.databricks.com/en/large-language-models/agent-framework.html)
 - [Agent Bricks](https://docs.databricks.com/en/large-language-models/agent-bricks.html)
 - [ChunkViz](https://github.com/gkamradt/ChunkViz) – Visualize text chunks for RAG
+- [agent-control-plane](https://github.com/ash1sh95/agent-control-plane) — Judge-before-action control plane for AI agents: policy gate, tool rate limiting, duplicate-call prevention, human approvals, audit log, and an eval harness for the gate itself. Includes a Databricks notebook that gates Unity Catalog–style tools and writes eval results to MLflow and Delta.
 
 ---
 
@@ -117,6 +118,7 @@
 - [Multi-stage Reasoning LLM Chains](https://www.databricks.com/learn/training/generative-ai-application-development)
 - [Enterprise-Grade AI Agents](https://learn.microsoft.com/en-us/azure/databricks/large-language-models/agent-framework)
 - [Evaluation & Governance of GenAI Systems](https://roitraining.com/course/generative-ai-solution-development)
+- [Agent governance pattern: judge-before-action](https://github.com/ash1sh95/agent-control-plane/blob/main/docs/design-decisions.md) — Six ADRs on governing tool-using agents: deterministic rules as the default judge, fail-closed LLM judges, per-call approvals, transport-independent governance for native and MCP tool calls.
 
 ---
 
